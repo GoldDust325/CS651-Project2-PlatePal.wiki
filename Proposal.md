@@ -4,7 +4,7 @@
 
 **Course:** CS 651 Web Systems
 
-**Status:** Proposal in progress
+**Status:** Proposal completed, pending submission
 
 ## Project Overview
 

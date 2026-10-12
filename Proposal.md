@@ -12,7 +12,7 @@ PlatePal is a proposed web application that uses Google Gemini to analyze food p
 
 ## Proposal Document
 
-The final proposal PDF will be linked here once completed.
+[View PlatePal Project 2 Proposal (PDF)](https://github.com/GoldDust325/CS651-Project2-PlatePal/blob/main/documentation/proposal/Project-2-Proposal-Platepal.pdf)
 
 ## Proposed Technologies
 

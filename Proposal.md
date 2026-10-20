@@ -1,4 +1,4 @@
-# PlatePal: CS 651 Project 2 Proposal
+[text](url)# PlatePal: CS 651 Project 2 Proposal
 
 **Project:** PlatePal, an AI-Powered Food Analysis Web Application
 
@@ -12,7 +12,7 @@ PlatePal is a proposed web application that uses Google Gemini to analyze food p
 
 ## Proposal Document
 
-[View PlatePal Project 2 Proposal (PDF)](https://github.com/GoldDust325/CS651-Project2-PlatePal/blob/main/documentation/proposal/Project-2-Proposal-Platepal.pdf)
+[Project-2-Proposal-Platepal(2).pdf](https://github.com/user-attachments/files/33704249/Project-2-Proposal-Platepal.2.pdf)
 
 ## Proposed Technologies
 
@@ -22,4 +22,3 @@ PlatePal is a proposed web application that uses Google Gemini to analyze food p
 - Google Firestore
 - Google Cloud Run
 - Docker
-

@@ -12,13 +12,14 @@ PlatePal is a proposed web application that uses Google Gemini to analyze food p
 
 ## Proposal Document
 
-[Project-2-Proposal-Platepal(2).pdf](https://github.com/user-attachments/files/33704249/Project-2-Proposal-Platepal.2.pdf)
+[Group-6-Project2-Proposal.pdf](https://github.com/user-attachments/files/33787430/Group-6-Project2-Proposal.pdf)
 
 ## Proposed Technologies
 
 - React, Node.js, and Express
-- Google Gemini API
+- Google Gemini API (3.8-flash)
 - Google Agent Development Kit (ADK)
 - Google Firestore
 - Google Cloud Run
 - Docker
+

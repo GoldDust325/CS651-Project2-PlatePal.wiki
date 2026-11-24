@@ -235,19 +235,37 @@ Frontend and integration development established the React application interface
 
 
 
+### Backend
+
 | File | Function |
 |---|---|
-| `server/index.js` | Initializes the Express server, middleware, and API routes. |
-| `server/middleware/verifyFirebaseToken.js` | Verifies Firebase ID tokens and establishes the authenticated user's identity. |
+| `server/index.js` | Initializes the Express server, shared middleware, and API routes. |
+| `server/middleware/verifyFirebaseToken.js` | Verifies Firebase ID tokens and establishes authenticated user identity. |
 | `server/routes/analyze.js` | Validates meal-photo and audio requests and forwards accepted requests for AI processing. |
-| `server/routes/meals.js` | Provides authenticated meal creation, retrieval, updating, and deletion. |
-| `server/routes/preferences.js` | Provides the API for updating companion preferences. |
 | `server/routes/googlePhotos.js` | Handles authorized Google Photos image imports. |
-| `server/services/googlePhotos.js` | Retrieves and validates selected Google Photos images. |
-| `server/services/adkClient.js` | Communicates with the Python ADK service and validates its responses. |
-| `server/schemas/analysis.schema.json` | Defines the shared request and response structures for meal analysis. |
-| `server/tests/analysis.fixtures.json` | Provides shared JSON examples for validating the analysis contract. |
+| `server/routes/meals.js` | Provides authenticated meal creation, retrieval, updating, and deletion. |
+| `server/routes/preferences.js` | Updates authenticated user companion style preferences. |
+| `server/routes/profile.js` | Initializes authenticated user profiles in Firestore. |
+| `server/services/adkClient.js` | Communicates with the Python ADK service and validates analysis responses. |
+| `server/services/firestoreMeals.js` | Manages user-specific meal storage and retrieval in Firestore. |
+| `server/services/googlePhotos.js` | Retrieves and validates authorized Google Photos images. |
+| `server/schemas/analysis.schema.json` | Defines the shared meal analysis request and response structures. |
+| `server/tests/analysis.fixtures.json` | Provides 16 shared JSON validation examples for the meal analysis contract. |
 
+### Backend Testing Files
+
+| File | Function |
+|---|---|
+| `server/tests/adkClient.test.js` | Tests ADK service communication and error handling. |
+| `server/tests/analysis.test.js` | Tests JSON analysis contract validation. |
+| `server/tests/analyze.test.js` | Tests the meal analysis API endpoint. |
+| `server/tests/auth.test.js` | Tests Firebase authentication middleware. |
+| `server/tests/firestoreMeals.test.js` | Tests Firestore meal storage operations. |
+| `server/tests/googlePhotos.test.js` | Tests Google Photos retrieval and media validation. |
+| `server/tests/googlePhotosImport.test.js` | Tests the Google Photos import endpoint. |
+| `server/tests/meals.test.js` | Tests authenticated Meal CRUD API operations. |
+| `server/tests/preferences.test.js` | Tests companion preference updates and validation. |
+| `server/tests/profile.test.js` | Tests authenticated user profile initialization. |
 ### Frontend
 
 | File | Function |

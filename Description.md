@@ -27,13 +27,36 @@ The project uses GitHub to document code contributions, development progress, an
 
 GitHub Issues are used to organize development responsibilities, track implementation tasks, and document testing and integration requirements.
 
-Five screenshots taken at different stages of development will be included to demonstrate how the Issues board changed over time.
+The following screenshots document five stages of project development, demonstrating how the Issues board evolved throughout the project.
 
-- Screenshot 1: Initial project planning — pending evidence
-- Screenshot 2: Early implementation — pending evidence
-- Screenshot 3: Backend and database development — pending evidence
-- Screenshot 4: Frontend and integration development — pending evidence
-- Screenshot 5: Final development and testing — pending evidence
+### 3.1 Initial Project Planning
+
+**Figure 1A. Initial GitHub Issues board setup.**
+
+<img width="1647" height="955" alt="Screenshot 2026-11-16 181826" src="https://github.com/user-attachments/assets/df54376e-2e1c-49d7-ace9-27866eaaf324" />
+
+*Figure 1A shows the GitHub Issues board during the initial planning stage of Project 2. The board lists the early backend and frontend implementation tasks created to organize development responsibilities.*
+
+
+
+**Figure 1B. Frontend development and cloud deployment planning.**
+<img width="1103" height="878" alt="Screenshot 2026-11-16 181846" src="https://github.com/user-attachments/assets/77e208b3-3f16-49c9-9542-a6cff7816b63" />
+
+*Figure 1B shows the continuation of the initial GitHub Issues board, highlighting planned frontend components, Google Photos integration, audio recording, Cloud Run deployment, and authenticated Firestore access.*
+
+
+**Figure 1C. Database, AI agent, and analytics planning.**
+<img width="1617" height="944" alt="Screenshot 2026-11-16 181912" src="https://github.com/user-attachments/assets/f1d3091a-9460-4df8-ad07-c565bc4f99ef" />
+
+*Figure 1C shows the second page of the initial GitHub Issues board, highlighting planned Firestore database services, ADK Meal Coach implementation, personalized coaching styles, analytics tracking, and AI comparison and evaluation requirements.*
+
+### 3.2 Early Implementation
+
+### 3.3 Backend and Database Development
+
+### 3.4 Frontend and Integration Development
+
+### 3.5 Final Development and Testing
 
 ## 4. Major Application Code Files
 

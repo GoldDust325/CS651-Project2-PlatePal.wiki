@@ -19,10 +19,25 @@ Development activities are tracked through GitHub Issues, feature branches, comm
 
 The project uses GitHub to document code contributions, development progress, and changes merged into the main branch.
 
-[[View PlatePal Commit History](https://github.com/GoldDust325/CS651-Project2-PlatePal/commits/main/)](https://github.com/GoldDust325/CS651-Project2-PlatePal/commits/main/)
+[View PlatePal Commit History](https://github.com/GoldDust325/CS651-Project2-PlatePal/commits/main/)
 
-**Commit History Screenshot:** To be added.
+**Figure CH-1A. Recent commit history and application integration.**
 
+<img width="982" height="905" alt="Commit-H1" src="https://github.com/user-attachments/assets/d3fd1864-4ac6-417b-9457-69c891933e0c" />
+
+*Figure CH-1A shows the PlatePal Project 2 main branch commit history from November 19 through November 22, 2026. The recorded contributions include Google Photos integration, shared JSON analysis contract fixtures, Firebase authentication, the Meal History interface, frontend security updates, and meal analysis contract integration. The commit history documents individual contributions and successful pull request merges into the main branch.*
+
+**Figure CH-1B. Backend, frontend, database, and cloud development commit history.**
+
+<img width="970" height="948" alt="Commit-H2" src="https://github.com/user-attachments/assets/560eda9f-2bdf-4992-ad3e-8ce1d8f7989d" />
+
+*Figure CH-1B shows the PlatePal Project 2 commit history during active implementation on November 19, 2026. Contributions include authenticated Meal CRUD API routes, companion preferences, the Express-to-ADK service client, Firestore data access security, initial React frontend implementation, Docker containerization, Cloud Run deployment documentation, and cloud IAM security configuration. The recorded commits and pull request merges demonstrate coordinated development across multiple application components.*
+
+**Figure CH-1C. Initial repository setup and foundational backend development.**
+
+<img width="995" height="845" alt="Commit-H3" src="https://github.com/user-attachments/assets/e61b9cbd-d6dc-4e3f-b081-3ae223f23170" />
+
+*Figure CH-1C shows the earliest PlatePal Project 2 commit history from October 11 through November 19, 2026. The recorded contributions include repository initialization, proposal documentation, Express backend configuration, shared JSON analysis contract implementation, Firebase authentication middleware, and initial Firestore database development. The commit history identifies individual contributors and records the integration of foundational backend components into the main branch.*
 
 ## 3. GitHub Issues Board Development History
 

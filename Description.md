@@ -23,11 +23,13 @@ The project uses GitHub to document code contributions, development progress, an
 
 **Commit History Screenshot:** To be added.
 
+
 ## 3. GitHub Issues Board Development History
 
 GitHub Issues are used to organize development responsibilities, track implementation tasks, and document testing and integration requirements.
 
 The following screenshots document five stages of project development, demonstrating how the Issues board evolved throughout the project.
+
 
 ### 3.1 Initial Project Planning
 
@@ -50,9 +52,37 @@ The following screenshots document five stages of project development, demonstra
 
 *Figure 1C shows the second page of the initial GitHub Issues board, highlighting planned Firestore database services, ADK Meal Coach implementation, personalized coaching styles, analytics tracking, and AI comparison and evaluation requirements.*
 
+
+
 ### 3.2 Early Implementation
 
+**Figure 2. Early implementation and GitHub Issues activity (November 19, 2026).**
+<img width="1673" height="945" alt="Screenshot 2026-11-19 222506" src="https://github.com/user-attachments/assets/1c879b84-0741-4647-95b7-7a3682e0a133" />
+*Figure 2 shows the GitHub Issues board during the early implementation stage on November 19, 2026. The Recent Activity view displays 13 recently updated issues, reflecting development activity across backend API routes, Firebase authentication, Google Photos integration, Firestore database services, and cloud deployment. Contributor assignments and issue comments demonstrate the transition from project planning to active implementation.*
+
+**Figure 2B. Assigned backend development responsibilities (November 19, 2026).**
+
+<img width="1799" height="945" alt="Screenshot 2026-11-19 222430" src="https://github.com/user-attachments/assets/8c17bd79-fce0-4dc0-bc9b-109102b62cea" />
+*Figure 2B shows the Assigned to Me view of the GitHub Issues board on November 19, 2026. Six backend issues were assigned to the contributor, covering Express server configuration, meal analysis API implementation, Firebase token verification, authorized Google Photos retrieval, user preference management, and the shared JSON analysis contract. Issue comments provide evidence of ongoing development activity.*
+
+
+**Figure 2C. Early code integration and repository development (November 19, 2026).**
+
+<img width="1454" height="948" alt="Screenshot 2026-11-19 222623" src="https://github.com/user-attachments/assets/95587424-7a2e-4aed-bd8c-d48454f50529" />
+*Figure 2C shows the PlatePal main branch on November 19, 2026, following the successful merge of pull request #54. The repository contains 37 commits and nine branches, with visible contributions related to backend implementation, shared analysis contract fixtures, Google Photos retrieval, Docker configuration, and Cloud Run deployment documentation.*
+
+
+
 ### 3.3 Backend and Database Development
+
+**Figure 3A. Express backend foundation and shared middleware implementation (November 18, 2026).**
+
+<img width="1621" height="910" alt="Screenshot 2026-11-18 104655" src="https://github.com/user-attachments/assets/9c81084d-185c-48cd-aded-2292a2bdc324" />
+*Figure 3A documents pull request #38 for BE-01, which established the initial Express backend foundation for PlatePal Project 2. The implementation included shared middleware, CORS configuration, environment variable management, request size limits, structured error handling, and the health check endpoint. The pull request also documented backend setup and testing procedures.*
+
+**Figure 3B. Meal analysis API requirements and acceptance criteria (November 18, 2026).**
+<img width="1920" height="1080" alt="Screenshot 2026-11-18 084609" src="https://github.com/user-attachments/assets/88843ffc-e108-45bf-bae6-6cfc94a95df0" />
+*Figure 3B documents GitHub Issue #31 (BE-02), which defines the implementation requirements for the POST /api/analyze endpoint. The requirements include authenticated photo and audio submissions, multipart form handling, media validation, Python ADK integration, structured analysis responses, and safe error handling. The issue also establishes acceptance criteria for real media processing and rejection of invalid or unauthenticated requests.*
 
 ### 3.4 Frontend and Integration Development
 

@@ -231,7 +231,7 @@ Frontend and integration development established the React application interface
 
 ## 4. Major Application Code Files
 
-### Backend
+
 
 
 
@@ -266,28 +266,75 @@ Frontend and integration development established the React application interface
 | `server/tests/meals.test.js` | Tests authenticated Meal CRUD API operations. |
 | `server/tests/preferences.test.js` | Tests companion preference updates and validation. |
 | `server/tests/profile.test.js` | Tests authenticated user profile initialization. |
+
 ### Frontend
 
 | File | Function |
 |---|---|
-| `frontend/react/App.jsx` | Provides the main React application interface. |
-| `frontend/react/SignIn.jsx` | Provides the sign-in interface. |
-| `frontend/react/components/LoginForm.jsx` | Displays the login form and handles submission through its parent component. |
-| `frontend/react/components/MealPicker.jsx` | Provides meal-photo selection. |
+| `frontend/react/App.jsx` | Manages the main application interface, application state, media selection, and meal analysis workflow. |
+| `frontend/react/SignIn.jsx` | Provides the sign-in and account creation interface. |
+| `frontend/react/AuthProvider.jsx` | Manages authentication state and provides authentication context to React components. |
+| `frontend/react/components/LoginForm.jsx` | Provides the user login form and handles credential submission. |
+| `frontend/react/components/CreateAccountForm.jsx` | Provides the user registration interface. |
+| `frontend/react/components/MealPicker.jsx` | Supports local meal-photo selection and Google Photos selection. |
 | `frontend/react/components/MealPreview.jsx` | Displays the selected meal image. |
-| `frontend/react/components/GooglePhotosGallery.jsx` | Displays Google Photos selections. |
+| `frontend/react/components/AudioRecorder.jsx` | Provides the audio recording interface for meal analysis. |
+| `frontend/react/components/CompanionSelector.jsx` | Provides Casual, Strict, and Athlete coaching style selection. |
+| `frontend/react/components/MealResults.jsx` | Displays meal analysis results and nutritional information. |
+| `frontend/react/components/MealHistory.jsx` | Provides the Meal History interface and placeholder dialog for future API integration. |
+| `frontend/react/components/GooglePhotosGallery.jsx` | Displays selected Google Photos images and thumbnails. |
+| `frontend/react/components/Navbar.jsx` | Provides application navigation. |
+| `frontend/react/components/Footer.jsx` | Provides the application footer. |
+| `frontend/react/components/FormField.jsx` | Provides reusable form input components. |
 | `frontend/react/hooks/useGooglePhotos.js` | Manages the Google Photos selection workflow. |
+| `frontend/react/app-main.jsx` | Initializes and renders the main React application. |
+| `frontend/react/signin-main.jsx` | Initializes and renders the React sign-in interface. |
+
+### Frontend Authentication and Integration Utilities
+
+| File | Function |
+|---|---|
+| `frontend/react/lib/auth.js` | Provides Firebase authentication utilities. |
+| `frontend/react/lib/authMessages.js` | Provides user-facing authentication error messages. |
+| `frontend/react/lib/authenticatedRequest.js` | Supports authenticated API requests using Firebase ID tokens. |
+| `frontend/react/lib/firebase.js` | Initializes the frontend Firebase configuration. |
 | `frontend/react/lib/googlePhotos.js` | Provides Google Photos integration utilities. |
+| `frontend/react/lib/mealAnalysis.js` | Handles meal analysis API requests. |
+| `frontend/react/lib/mealAnalysisContract.js` | Maps frontend requests and backend responses to the shared BE-08 analysis contract. |
+| `frontend/react/lib/mediaFiles.js` | Provides media file handling and validation utilities. |
+
+### Frontend Testing Files
+
+| File | Function |
+|---|---|
+| `frontend/tests/auth.test.js` | Tests frontend authentication behavior and utilities. |
+| `frontend/tests/firebase-auth.emulator.mjs` | Tests Firebase authentication integration using the local Firebase Authentication emulator. |
+| `frontend/tests/firebase-emulator.json` | Provides configuration for local Firebase emulator testing. |
+| `frontend/tests/googlePhotos.test.js` | Tests Google Photos integration and selection workflows. |
+| `frontend/tests/mealAnalysis.test.js` | Tests meal analysis requests, response mapping, and analysis contract integration. |
+
 
 ### Configuration and Deployment
 
 | File | Function |
 |---|---|
+| `Dockerfile` | Defines the Express backend container build for Cloud Run deployment. |
+| `.dockerignore` | Excludes unnecessary files from the backend Docker build. |
+| `.gcloudignore` | Excludes local credentials and unnecessary files from Google Cloud deployment uploads. |
+| `server/.env.example` | Provides example backend environment variable configuration. |
+| `server/package.json` | Defines backend dependencies, application scripts, and automated test commands. |
+| `server/package-lock.json` | Records backend dependency versions for reproducible installations. |
+| `frontend/Dockerfile` | Defines the frontend container build for Cloud Run deployment. |
+| `frontend/.dockerignore` | Excludes unnecessary files from the frontend Docker build. |
+| `frontend/.gcloudignore` | Excludes unnecessary files from frontend cloud deployment uploads. |
+| `frontend/.env.example` | Provides example frontend environment variable configuration. |
 | `frontend/vite.config.js` | Configures the frontend development server and production build. |
-| `frontend/Dockerfile` | Defines the frontend container build. |
-| `server/package.json` | Defines backend dependencies and test commands. |
-| `frontend/package.json` | Defines frontend dependencies and build commands. |
-| `README.md` | Provides the repository overview and setup information. |
+| `frontend/package.json` | Defines frontend dependencies, development scripts, and testing commands. |
+| `frontend/package-lock.json` | Records frontend dependency versions for reproducible installations. |
+| `frontend/APP_INTEGRATION.md` | Documents frontend application integration. |
+| `frontend/README.md` | Provides frontend project documentation and setup information. |
+| `README.md` | Provides the overall repository overview and project information. |
+| `START_HERE.md` | Provides an introductory guide to the project repository. |
 
 ## 5. Testing and Development Progress
 

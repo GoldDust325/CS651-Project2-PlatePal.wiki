@@ -84,6 +84,12 @@ The following screenshots document five stages of project development, demonstra
 <img width="1920" height="1080" alt="Screenshot 2026-11-18 084609" src="https://github.com/user-attachments/assets/88843ffc-e108-45bf-bae6-6cfc94a95df0" />
 *Figure 3B documents GitHub Issue #31 (BE-02), which defines the implementation requirements for the POST /api/analyze endpoint. The requirements include authenticated photo and audio submissions, multipart form handling, media validation, Python ADK integration, structured analysis responses, and safe error handling. The issue also establishes acceptance criteria for real media processing and rejection of invalid or unauthenticated requests.*
 
+**Figure 3C. Firebase authentication and backend security implementation.**
+<img width="1135" height="846" alt="BE-03" src="https://github.com/user-attachments/assets/1cd7b294-cb83-4097-b348-3b51df9fbe0e" />
+
+*Figure 3C documents the successful merge of pull request #40 for BE-03, implementing Firebase ID token verification middleware and authentication protection within the PlatePal Express backend. The implementation established trusted user identities, protected the analysis, meals, and preferences endpoints, and introduced structured authentication error responses. Reported testing results included successful manual API tests, automated authentication tests, and regression tests with zero failures.*
+
+
 ### 3.4 Frontend and Integration Development
 
 ### 3.5 Final Development and Testing

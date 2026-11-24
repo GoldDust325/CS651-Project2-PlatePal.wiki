@@ -120,6 +120,25 @@ The following screenshots document five stages of project development, demonstra
 *Figure 3H documents the successful merge of pull request #54 for BE-08, correcting the shared JSON analysis contract fixture export to include all 16 validation examples. The fixtures cover image and audio conflicts, user corrections, and invalid response scenarios while preserving the existing JSON schema and API behavior. All 89 reported validation checks and automated backend tests passed with zero failures. End-to-end integration with React and the Python ADK service remained pending at this stage.*
 
 
+**Figure 3I. Firestore database schema and user profile configuration.**
+<img width="809" height="851" alt="DB-01" src="https://github.com/user-attachments/assets/b99536c0-1842-4736-bb37-cfaa246eff20" />
+*Figure 3I documents the successful merge of pull request #41 for DB-01, which added Firestore database schema documentation. The reported work included Firebase project configuration, production-mode security rules, user profiles, nested meal documents, nutritional estimates, corrections, and timestamps. The database structure was aligned with the shared BE-08 JSON analysis contract. Express backend integration, real Firebase authentication testing, and user-specific meal history retrieval remained pending at this stage.*
+
+
+**Figure 3J. Firestore meal storage service implementation and testing.**
+<img width="800" height="907" alt="DB-02" src="https://github.com/user-attachments/assets/4b0a0935-72b9-44d1-83ed-c0b0be604e2b" />
+
+*Figure 3J documents the successful merge of pull request #42 for DB-02, implementing the Firestore meal storage service. The implementation supports saving, retrieving, updating, and deleting meal records, validates reviewed analysis results, and organizes meal records under individual user accounts. All eight unit tests passed, and live Firestore testing successfully verified database operations. Express API integration, deployed frontend persistence, and cross-user access verification remained pending at this stage.*
+
+
+**Figure 3K. Firestore data access security and authorization documentation.**
+<img width="801" height="935" alt="DB-03" src="https://github.com/user-attachments/assets/528715e9-fd50-4c27-8433-693d469572d2" />
+
+
+*Figure 3K documents the successful merge of pull request #44 for DB-03, which added Firestore data access security documentation. The documentation covers Firebase ID token verification, user-specific database operations using verified Firebase UIDs, production-mode security rules, and Express backend security requirements. Reported authentication tests, Firestore unit tests, and live database CRUD operations passed successfully. Cross-user access testing, least-privilege Cloud Run permissions, and complete application security verification remained pending at this stage.*
+
+The backend and database development stages established the Express API foundation, Firebase authentication, authorized media retrieval, meal storage, companion preferences, and the shared JSON analysis contract. Automated testing was conducted throughout development, with implementation details and results documented in GitHub pull requests. Additional testing results and outstanding integration requirements are presented in Section 5: Testing and Development Progress.
+
 ### 3.4 Frontend and Integration Development
 
 ### 3.5 Final Development and Testing

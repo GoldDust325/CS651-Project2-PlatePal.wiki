@@ -71,24 +71,6 @@ The following screenshots document five stages of project development, demonstra
 <img width="1454" height="948" alt="Screenshot 2026-11-19 222623" src="https://github.com/user-attachments/assets/95587424-7a2e-4aed-bd8c-d48454f50529" />
 *Figure 2C shows the PlatePal main branch on November 19, 2026, following the successful merge of pull request #54. The repository contains 37 commits and nine branches, with visible contributions related to backend implementation, shared analysis contract fixtures, Google Photos retrieval, Docker configuration, and Cloud Run deployment documentation.*
 
-**Figure 3D. Authorized Google Photos retrieval service implementation.**
-<img width="827" height="948" alt="BE-04" src="https://github.com/user-attachments/assets/284e9937-877a-4161-ae64-cf3f9ab9c721" />
-
-*Figure 3D documents the successful merge of pull request #53 for BE-04, implementing the authorized Google Photos retrieval service. The implementation included OAuth access-token validation, selected-media retrieval, supported image format validation, trusted download URL restrictions, image-size limits, file signature verification, and secure error handling. Automated backend testing and schema validation produced 89 successful checks with zero failures.*
-
-**Figure 3E. Meal CRUD API development and technical documentation.**
-<img width="821" height="947" alt="BE-05" src="https://github.com/user-attachments/assets/ce75a660-e266-4310-942e-e8fa0a4cef08" />
-
-*Figure 3E documents the successful merge of pull request #50 for BE-05, which added technical documentation for the Meal CRUD API. The documentation covers POST, GET, PATCH, and DELETE endpoints, Firebase authentication, user-scoped Firestore access, JSON schema validation, error handling, and automated testing. The previously verified backend test suite reported 50 out of 50 tests passing. The documentation also identifies pending live Firebase, Firestore, and frontend integration testing.*
-
-
-**Figure 3F. Companion preferences API implementation and testing.**
-<img width="819" height="945" alt="BE-06" src="https://github.com/user-attachments/assets/d2adf438-285d-4cbc-be0a-cf0ecd905279" />
-
-*Figure 3F documents the successful merge of pull request #51 for BE-06, implementing the authenticated Companion Preferences API. The PATCH /api/preferences endpoint supports Casual, Strict, and Athlete coaching styles, validates user selections, and uses the trusted Firebase UID for user-specific Firestore updates while preserving existing profile fields. All 10 companion preferences tests and all 60 backend tests passed. Live Firebase authentication, preference persistence, cross-user isolation, and frontend integration remained pending at this stage.*
-
-**Figure 3G. Express-to-ADK service client implementation and testing.**
-
 
 ### 3.3 Backend and Database Development
 
@@ -107,6 +89,24 @@ The following screenshots document five stages of project development, demonstra
 <img width="1135" height="846" alt="BE-03" src="https://github.com/user-attachments/assets/1cd7b294-cb83-4097-b348-3b51df9fbe0e" />
 
 *Figure 3C documents the successful merge of pull request #40 for BE-03, implementing Firebase ID token verification middleware and authentication protection within the PlatePal Express backend. The implementation established trusted user identities, protected the analysis, meals, and preferences endpoints, and introduced structured authentication error responses. Reported testing results included successful manual API tests, automated authentication tests, and regression tests with zero failures.*
+
+**Figure 3D. Authorized Google Photos retrieval service implementation.**
+<img width="827" height="948" alt="BE-04" src="https://github.com/user-attachments/assets/284e9937-877a-4161-ae64-cf3f9ab9c721" />
+
+*Figure 3D documents the successful merge of pull request #53 for BE-04, implementing the authorized Google Photos retrieval service. The implementation included OAuth access-token validation, selected-media retrieval, supported image format validation, trusted download URL restrictions, image-size limits, file signature verification, and secure error handling. Automated backend testing and schema validation produced 89 successful checks with zero failures.*
+
+**Figure 3E. Meal CRUD API development and technical documentation.**
+<img width="821" height="947" alt="BE-05" src="https://github.com/user-attachments/assets/ce75a660-e266-4310-942e-e8fa0a4cef08" />
+
+*Figure 3E documents the successful merge of pull request #50 for BE-05, which added technical documentation for the Meal CRUD API. The documentation covers POST, GET, PATCH, and DELETE endpoints, Firebase authentication, user-scoped Firestore access, JSON schema validation, error handling, and automated testing. The previously verified backend test suite reported 50 out of 50 tests passing. The documentation also identifies pending live Firebase, Firestore, and frontend integration testing.*
+
+
+**Figure 3F. Companion preferences API implementation and testing.**
+<img width="819" height="945" alt="BE-06" src="https://github.com/user-attachments/assets/d2adf438-285d-4cbc-be0a-cf0ecd905279" />
+
+*Figure 3F documents the successful merge of pull request #51 for BE-06, implementing the authenticated Companion Preferences API. The PATCH /api/preferences endpoint supports Casual, Strict, and Athlete coaching styles, validates user selections, and uses the trusted Firebase UID for user-specific Firestore updates while preserving existing profile fields. All 10 companion preferences tests and all 60 backend tests passed. Live Firebase authentication, preference persistence, cross-user isolation, and frontend integration remained pending at this stage.*
+
+**Figure 3G. Express-to-ADK service client implementation and testing.**
 
 **Figure 3G. Express-to-ADK service client implementation and testing.**
 <img width="803" height="941" alt="BE-07" src="https://github.com/user-attachments/assets/3a77fcf0-bc88-4794-8ecb-476bcb7caf57" />

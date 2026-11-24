@@ -141,6 +141,38 @@ The backend and database development stages established the Express API foundati
 
 ### 3.4 Frontend and Integration Development
 
+**Figure 4A. Initial frontend implementation and repository integration.**
+<img width="818" height="834" alt="Screenshot 2026-11-23 193408" src="https://github.com/user-attachments/assets/f1d27bdb-477c-4c5a-9920-2a6bea2b359f" />
+
+*Figure 4A documents the successful merge of pull request #45, integrating the initial PlatePal frontend from the feature/platepal-frontend branch into the main branch. The pull request included changes to 68 files, establishing the frontend codebase for subsequent development and integration. Detailed implementation descriptions and testing results were not provided in the pull request.*
+
+**Figure 4B. Initial React frontend architecture and component implementation.**
+
+<img width="1171" height="947" alt="React-App" src="https://github.com/user-attachments/assets/55d81365-a7b2-4e61-86a1-5ff46620510f" />
+
+*Figure 4B shows the React frontend file structure and App.jsx implementation introduced through pull request #45. The frontend includes components for meal selection, image previews, audio recording, companion style selection, meal analysis results, login, and account creation. The App.jsx component manages application state, media selection, loading states, error handling, and analysis request cancellation.*
+
+**Figure 4C. Google Photos selection and meal preview integration.**
+<img width="823" height="828" alt="FE-02" src="https://github.com/user-attachments/assets/0fe3de09-8f6a-4f37-b0ec-1408cf3fb6ea" />
+
+
+*Figure 4C documents the successful merge of pull request #55 for FE-02, integrating Google Photos selection and meal previews into the PlatePal frontend. The implementation supports Google Photos Picker authorization, image selection, thumbnail previews, and importing selected images into the meal preview while retaining local file selection. The frontend integration reuses the BE-04 backend retrieval service and its authorization and image validation controls. Automated frontend and backend tests passed, along with the production build. Deployed application testing, non-test-account access, and live agent analysis remained pending at this stage.*
+
+**Figure 4D. Meal History interface and placeholder dialog implementation.**
+<img width="811" height="664" alt="FE-07" src="https://github.com/user-attachments/assets/cbb01545-8333-4b16-a567-a64181ed3833" />
+
+*Figure 4D documents the successful merge of pull request #58 for FE-07, introducing the Meal History button and placeholder dialog within the PlatePal frontend. The implementation includes navigation controls, keyboard accessibility, and dialog focus handling. All 12 existing frontend tests and the production Vite build passed. Meal history API integration, saved meal retrieval, and meal editing and deletion functionality remained pending at this stage.*
+
+
+**Figure 4E. Firebase sign-in, account creation, and user profile integration.**
+<img width="826" height="769" alt="FE-09-10" src="https://github.com/user-attachments/assets/eed2379a-14c2-40f6-9d07-5084ebdc3c12" />
+
+*Figure 4E documents the successful merge of pull request #57 for FE-09 and FE-10, integrating Firebase Authentication into the PlatePal sign-in and account creation forms. The implementation supports session restoration, optional session persistence, sign-out, credential validation, and authenticated Express API requests. It also introduces user profile initialization in Firestore using verified Firebase UIDs. All 118 reported local validation checks passed, along with the production build. Cloud Run deployment and the remaining ADK meal analysis integration were still pending at this stage.*
+
+
+
+
+
 ### 3.5 Final Development and Testing
 
 ## 4. Major Application Code Files

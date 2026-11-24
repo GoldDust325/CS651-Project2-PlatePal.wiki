@@ -81,7 +81,9 @@ The following screenshots document five stages of project development, demonstra
 *Figure 3A documents pull request #38 for BE-01, which established the initial Express backend foundation for PlatePal Project 2. The implementation included shared middleware, CORS configuration, environment variable management, request size limits, structured error handling, and the health check endpoint. The pull request also documented backend setup and testing procedures.*
 
 **Figure 3B. Meal analysis API requirements and acceptance criteria (November 18, 2026).**
-<img width="1920" height="1080" alt="Screenshot 2026-11-18 084609" src="https://github.com/user-attachments/assets/88843ffc-e108-45bf-bae6-6cfc94a95df0" />
+<img width="822" height="894" alt="BE-02" src="https://github.com/user-attachments/assets/8eaf5680-56d8-4861-a288-9ad7a72602ff" />
+
+
 *Figure 3B documents GitHub Issue #31 (BE-02), which defines the implementation requirements for the POST /api/analyze endpoint. The requirements include authenticated photo and audio submissions, multipart form handling, media validation, Python ADK integration, structured analysis responses, and safe error handling. The issue also establishes acceptance criteria for real media processing and rejection of invalid or unauthenticated requests.*
 
 **Figure 3C. Firebase authentication and backend security implementation.**

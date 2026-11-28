@@ -12,16 +12,16 @@ The project integrates Google Photos, Firebase Authentication, Google Firestore,
 
 ## Deployed Application
 
-**Application:** [[PlatePal](https://platepal-frontend-cgbwb6jlea-uw.a.run.app/)](https://platepal-frontend-cgbwb6jlea-uw.a.run.app)
+**Application:** [PlatePal](https://platepal-frontend-cgbwb6jlea-uw.a.run.app)
 
-**GitHub Repository:** [[CS651-Project2-PlatePal](https://github.com/GoldDust325/CS651-Project2-PlatePal)](https://github.com/GoldDust325/CS651-Project2-PlatePal)
+**GitHub Repository:** [CS651-Project2-PlatePal](https://github.com/GoldDust325/CS651-Project2-PlatePal)
 
 ## Development Team
 
 - Michelle Golden
 - Victor Ly
 - Matthew Chou
-- Shiv Shankar
+- Shiv Shankar Yadav
 
 **Course:** CS 651 — Web Systems
 

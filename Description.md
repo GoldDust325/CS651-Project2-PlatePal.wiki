@@ -336,7 +336,22 @@ Frontend and integration development established the React application interface
 | `README.md` | Provides the overall repository overview and project information. |
 | `START_HERE.md` | Provides an introductory guide to the project repository. |
 
-## 5. Testing and Development Progress
+<html>
+<body>
+<!--StartFragment--><h2><span>5. Testing and Development Progress</span></h2><h3><span>5.1 Initial Automated Testing — November 22, 2026</span></h3><p><span>Automated testing performed on November 22, 2026, produced the following results:</span></p><ul><li><p><span>Backend Node.js tests: 84 passed, 0 failed.</span></p></li><li><p><span>JSON schema validations: 16 passed, 0 failed.</span></p></li><li><p><span>Frontend automated tests: 6 passed, 0 failed.</span></p></li><li><p><span>Frontend production build: Successful.</span></p></li><li><p><span>Frontend npm audit: 0 reported vulnerabilities after the Vite security update.</span></p></li></ul><p><span>Local Express health checks and local frontend-to-backend proxy tests also succeeded.</span></p><h3><span>5.2 Expanded Automated Testing — November 28, 2026</span></h3><p><span>Additional integration testing was performed using a temporary local testing branch created from </span><code><span>feat/adk-meal-coach</span></code><span>.</span></p>
+Testing Component | Passed | Failed
+-- | -- | --
+JSON Schema Validation | 20 | 0
+Express Backend | 102 | 0
+React Frontend | 33 | 0
+Python ADK Service | 40 | 0
+Total | 195 | 0
+
+<p><span>The Python ADK health endpoint returned HTTP 200 OK.</span></p><p><span>Live testing confirmed that meal analysis requests traveled from React through Express to the Python ADK service.</span></p><h3><span>5.5 Cloud Run Deployment Verification</span></h3><p><span>The deployed Express backend returned HTTP 200 OK from its health endpoint on November 28, 2026.</span></p><p><span>The CORS response header correctly identified the deployed PlatePal frontend origin.</span></p><p><span>Both deployed services remained accessible following the transfer of the project's billing association to the educational Google Cloud billing account.</span></p><p><span>The deployed frontend continued to display demo-mode authentication. Final deployment configuration and Firebase authentication verification remain outstanding.</span></p><h3><span>5.6 Integration Challenges and Pending Validation</span></h3><p><span>Live Gemini integration testing identified several external service and configuration challenges:</span></p><ul><li><p><span>HTTP 401 authentication errors were resolved by creating and validating a new Gemini API key.</span></p></li><li><p><span>HTTP 402 errors indicated depleted prepaid credits.</span></p></li><li><p><span>The project billing association was transferred to the educational Google Cloud billing account.</span></p></li><li><p><span>Subsequent independent Gemini testing returned HTTP 503 due to high model demand.</span></p></li><li><p><span>Four live meal analysis attempts reached the configured 110-second ADK deadline.</span></p></li><li><p><span>One attempt successfully completed food identification before timing out during coaching.</span></p></li></ul><p><span>These findings were documented in the relevant GitHub backend issues.</span></p><p><span>Although all automated tests passed, complete live meal analysis, external-user Google Photos access, Firestore persistence through the live application, companion recommendation behavior, and final production deployment remain pending end-to-end verification.</span></p><!--EndFragment-->
+</body>
+</html>## 5. Testing and Development Progress
+
+### 5.1 Initial Automated Testing — November 22, 2026
 
 Automated testing performed on November 22, 2026, produced the following results:
 
@@ -348,7 +363,101 @@ Automated testing performed on November 22, 2026, produced the following results
 
 Local Express health checks and local frontend-to-backend proxy tests also succeeded.
 
-Full application integration testing remains in progress, including Firebase Authentication, Google Photos external-user access, Firestore persistence, and live Python ADK analysis.
+### 5.2 Expanded Automated Testing — November 28, 2026
+
+Additional integration testing was performed using a temporary local testing branch created from `feat/adk-meal-coach`.
+
+| Testing Component | Passed | Failed |
+|---|---:|---:|
+| JSON Schema Validation | 20 | 0 |
+| Express Backend | 102 | 0 |
+| React Frontend | 33 | 0 |
+| Python ADK Service | 40 | 0 |
+| **Total** | **195** | **0** |
+
+All 195 automated tests passed, producing a 100% pass rate.
+
+**Figure T-1A. BE-08 shared JSON schema validation results: 20 passed, 0 failed.**
+<img width="1506" height="790" alt="Backend_Test_Passed_1" src="https://github.com/user-attachments/assets/b48184d5-6696-4eba-83fd-870b604e5d49" />
+
+
+**Figure T-1B. Express backend automated testing results: 102 passed, 0 failed.**
+<img width="680" height="444" alt="Backend_Test_passed_5" src="https://github.com/user-attachments/assets/c576afb2-9fda-4f53-8321-82aa22eb29ce" />
+
+
+**Figure T-2. React frontend automated testing results: 33 passed, 0 failed.**
+<img width="766" height="753" alt="Frontend_Test_Passes_1" src="https://github.com/user-attachments/assets/d07f0df2-3913-4530-b80b-e707f14129b4" />
+
+
+**Figure T-3. Python ADK service automated testing results: 40 passed, 0 failed, with 17 deprecation warnings.**
+<img width="1500" height="278" alt="Python_ADK_Test_Passed_1" src="https://github.com/user-attachments/assets/6470341b-f246-47dd-8ccf-a793f407956f" />
+
+
+Testing included Firebase authentication, API request validation, Google Photos integration, Firestore meal storage, user preferences, goals management, shared JSON contract compatibility, and ADK agent behavior.
+
+The Python test suite reported 17 deprecation warnings related to Starlette and the ADK SequentialAgent implementation. These warnings did not cause test failures.
+
+
+### 5.3 Branch Integration Verification
+
+The ADK development branch contained 62 additional commits beyond the main branch at the time of testing.
+
+A Git merge simulation confirmed that no merge conflicts existed between the two branches.
+
+The extended JSON contract, backend API modifications, Firestore goals storage, and ADK service integration were reviewed before automated testing.
+
+No application source code changes were required during this integration testing session.
+
+### 5.4 Local Application Integration
+
+All three application services started successfully in the local development environment:
+
+| Service | Local Address | Status |
+|---|---|---|
+| React Frontend | http://localhost:5173/ | Running |
+| Express Backend | http://localhost:5001/ | Running |
+| Python ADK Service | http://127.0.0.1:8000/ | Running |
+
+The Python ADK health endpoint returned HTTP 200 OK.
+
+Live testing confirmed that meal analysis requests traveled from React through Express to the Python ADK service.
+
+**Figure T-4. PlatePal local application dashboard displaying meal upload options, companion style selection, and the Meal History interface.**
+<img width="1785" height="990" alt="PlatePal_LocAL_App" src="https://github.com/user-attachments/assets/570bc212-02ab-4f33-8468-a4b11d9745ce" />
+
+
+### 5.5 Cloud Run Deployment Verification
+
+The deployed Express backend returned HTTP 200 OK from its health endpoint on November 28, 2026.
+
+The CORS response header correctly identified the deployed PlatePal frontend origin.
+
+Both deployed services remained accessible following the transfer of the project's billing association to the educational Google Cloud billing account.
+
+The deployed frontend continued to display demo-mode authentication. Final deployment configuration and Firebase authentication verification remain outstanding.
+
+**Figure T-5. Deployed Cloud Run backend health check confirming HTTP 200 OK and correct CORS configuration.**
+<img width="946" height="141" alt="Deployed_Cloud_Run" src="https://github.com/user-attachments/assets/20ae11a9-81dc-4654-8669-9876b59c1350" />
+
+
+### 5.6 Integration Challenges and Pending Validation
+
+Live Gemini integration testing identified several external service and configuration challenges:
+
+- HTTP 401 authentication errors were resolved by creating and validating a new Gemini API key.
+- HTTP 402 errors indicated depleted prepaid credits.
+- The project billing association was transferred to the educational Google Cloud billing account.
+- Subsequent independent Gemini testing returned HTTP 503 due to high model demand.
+- Five live meal analysis attempts reached the configured 110-second ADK deadline.
+- Four attempts timed out during food identification, while one successfully completed identification before timing out during coaching.
+
+**Figure T-6. Live ADK integration testing showing successful food identification in one attempt and subsequent analysis timeouts.**
+<img width="763" height="226" alt="Live_ADK_Timeouts" src="https://github.com/user-attachments/assets/e2d79461-fd58-4898-807e-e09ef5e9ee18" />
+
+
+These findings were documented in the relevant GitHub backend issues.
+
+Although all automated tests passed, complete live meal analysis, external-user Google Photos access, Firestore persistence through the live application, companion recommendation behavior, and final production deployment remain pending end-to-end verification.
 
 ## 6. Remaining Documentation
 

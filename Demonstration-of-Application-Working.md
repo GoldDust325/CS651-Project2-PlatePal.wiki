@@ -299,7 +299,12 @@ and D-20.
 
 #### Victor Ly — Frontend Development
 
-<!-- INSERT VICTOR'S DEMONSTRATION SCREENSHOTS -->
+- Website UI: Built and styled the pages, including Sign In, Create Account, and App Page.
+- Companion Selector: Added the interactive Casual, Strict, and Athlete Slider with matching icons.
+- Meal Input Controls: Added manual image uploads, file validation, meal previews, and voice/audio input controls.
+- Google Photo Integration: Connected Google authorization and the photo picker, displayed selected thumbnails, and allowed users to load it into the meal preview.
+- Firebase authentication: Implemented account creation, email/password sign-in, sign-out, session restoration, and "Keep me signed in"
+- Stylized buttons with endpoints for Meal History and Analyze Meal
 
 #### Matthew Chou — Cloud and Database Integration
 

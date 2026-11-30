@@ -39,6 +39,28 @@ The project uses GitHub to document code contributions, development progress, an
 
 *Figure CH-1C shows the earliest PlatePal Project 2 commit history from October 11 through November 19, 2026. The recorded contributions include repository initialization, proposal documentation, Express backend configuration, shared JSON analysis contract implementation, Firebase authentication middleware, and initial Firestore database development. The commit history identifies individual contributors and records the integration of foundational backend components into the main branch.*
 
+### 2.1 Individual Contributor Statistics
+
+GitHub contributor statistics provide an additional view of project development activity.
+
+**Figure CH-2. PlatePal Project 2 GitHub contributor statistics captured on November 29, 2026.**
+
+<!-- INSERT GitHub-Contributor-Statistics-Nov29-2026 -->
+
+| Contributor | GitHub Username | Commits | Lines Added | Lines Deleted |
+|---|---|---:|---:|---:|
+| Shiv Shankar Yadav | shivshankar123 | 61 | 3,790 | 273 |
+| Matthew Chou | MatthewChou | 20 | 1,879 | 144 |
+| Michelle Golden | GoldDust325 | 15 | 8,638 | 228 |
+| Victor Ly | Vly03 | 4 | 6,157 | 113 |
+
+The displayed reporting period ended on November 28, 2026, and excludes merge commits.
+
+Commit counts and lines changed provide quantitative indicators of repository activity but do not independently measure individual effort, code
+quality, or development complexity.
+
+Additional contributions include application testing, integration troubleshooting, database verification, cloud deployment, issue management, and technical documentation.
+
 ## 3. GitHub Issues Board Development History
 
 GitHub Issues are used to organize development responsibilities, track implementation tasks, and document testing and integration requirements.
@@ -228,6 +250,96 @@ The backend and database development stages established the Express API foundati
 Frontend and integration development established the React application interface, media selection workflows, Firebase authentication, meal analysis contract integration, and initial cloud deployment. These contributions connected multiple development areas and established the foundation for complete application functionality. Remaining integration requirements and final testing results will be documented in Section 3.5.
 
 ### 3.5 Final Development and Testing
+
+Final development and production integration were conducted on November 28–29, 2026.
+
+The integrated application successfully connected the React frontend, Express backend, Firebase Authentication, Cloud Firestore, Google Photos, Gemini, and Python ADK services.
+
+### 3.5.1 ADK and Shared Contract Integration
+
+The integrated multi-agent ADK implementation supports:
+
+- Meal identification from submitted media.
+- Casual, Strict, and Athlete coaching styles.
+- Structured nutritional estimates.
+- Dietary context and allergy information.
+- Authorized meal history retrieval.
+- Personalized nutritional and fitness goals.
+- Backward-compatible JSON contract extensions.
+
+The expanded integration test suite produced 195 passing automated tests.
+
+### 3.5.2 Final Companion Preference Integration
+
+Production testing identified an issue in which the selected companion style was reset following sign-out and sign-in.
+
+Michelle Golden investigated and corrected the frontend-to-backend integration through PR #64.
+
+The implementation included:
+
+- Retrieval of the authenticated user's stored
+  companion preference.
+- Authenticated preference updates.
+- Preservation of existing Firestore profile fields.
+- Restoration of saved preferences following login.
+- Updated automated profile tests.
+- Successful local regression testing.
+
+[View Pull Request #64](https://github.com/GoldDust325/CS651-Project2-PlatePal/pull/64)
+
+### 3.5.3 Production Deployment
+
+Following successful regression testing, the updated backend and frontend were deployed to Google Cloud Run.
+
+The deployment used source files from merged main branch commit `3bb5d46`.
+
+Both updated services were verified before production traffic was migrated.
+
+**Figure 5A. Updated Express backend deployment.**
+
+<img width="1372" height="171" alt="CL3-Updated-Backend-Deployment-Success" src="https://github.com/user-attachments/assets/f121c05b-0fe4-4b8a-b9cc-6a11de4ec11c" />
+
+
+**Figure 5B. Successful frontend container build using Google Cloud Build.**
+
+<img width="1506" height="445" alt="CL6-Frontend-Cloud-Build-Success" src="https://github.com/user-attachments/assets/d83bd8c0-a4ee-43d9-92ce-5427ea3a20a6" />
+
+
+**Figure 5C. Updated frontend revision deployment.**
+
+<img width="1490" height="118" alt="CL7-Updated-Frontend-Revision-Deployment" src="https://github.com/user-attachments/assets/4d88cd47-cdb6-46eb-8938-cc56106083d9" />
+
+
+**Figure 5D. Final frontend production traffic migration.**
+
+<img width="1365" height="374" alt="CL9-Updated-Frontend-Production-Traffic" src="https://github.com/user-attachments/assets/f65d7584-09e2-46b9-b5ab-991ae8a74a39" />
+
+
+Production verification confirmed that the saved companion preference persisted across authentication sessions.
+
+### 3.5.4 Final Backend Issue Completion
+
+The following backend development issues were completed and closed on GitHub:
+
+| Issue | Development Area | Status |
+|---|---|---|
+| BE-01 | Express server and middleware | Closed |
+| BE-02 | Meal analysis API | Closed |
+| BE-03 | Firebase token verification | Closed |
+| BE-04 | Authorized Google Photos retrieval | Closed |
+| BE-05 | Meal CRUD API | Closed |
+| BE-06 | Companion preferences | Closed |
+| BE-08 | Shared JSON analysis contract | Closed |
+
+Supporting issue comments document implementation, automated testing, production verification, and relevant screenshots.
+
+[View GitHub Issues](https://github.com/GoldDust325/CS651-Project2-PlatePal/issues)
+
+**Figure 5E. Final backend issue completion and GitHub project status.**
+
+<!-- INSERT FINAL CLOSED BACKEND ISSUES SCREENSHOT -->
+
+Additional production evidence is documented on the Demonstration of Application Working, Google Database, and Google Cloud Logging Wiki pages.
 
 ## 4. Major Application Code Files
 

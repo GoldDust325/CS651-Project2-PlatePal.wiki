@@ -322,37 +322,43 @@ Production verification confirmed that the saved companion preference persisted 
 
 [View GitHub Issues](https://github.com/GoldDust325/CS651-Project2-PlatePal/issues)
 
-The following screenshots document the completed GitHub issues assigned to each project team member as of November 29, 2026.
+The following screenshots document development progress within each team member's primary area of responsibility as of November 29, 2026.
 
 #### Michelle Golden — Backend and API Development
 
 **Figure 5E. Completed assigned backend and API development issues.**
 
-<!-- INSERT IB5 -->
+<img width="1667" height="542" alt="IB5-Final-Backend-Issues-Closed" src="https://github.com/user-attachments/assets/62e5d9f4-ea85-4ac8-9b5d-ceabf45dfd12" />
+
 
 #### Victor Ly — Frontend Development
 
-**Figure 5F. Completed assigned frontend development issues.**
+**Figure 5F. Development progress and issue status.**
 
-<!-- INSERT IB6 -->
+<img width="1434" height="822" alt="IB9-Victor-Closed-Open" src="https://github.com/user-attachments/assets/cd9a1bdc-533b-402f-a510-6b1f72671c3b" />
+
 
 #### Matthew Chou — Cloud and Database Integration
 
 **Figure 5G. Completed assigned cloud deployment and database integration issues.**
 
-<!-- INSERT IB7 -->
+<img width="1602" height="634" alt="IB8-Matthew-Closed" src="https://github.com/user-attachments/assets/f50c6259-c3aa-45a9-8c93-28efb0bb6f8e" />
+
 
 #### Shiv Shankar Yadav — ADK Agent Development
 
-**Figure 5H. Completed assigned ADK agent development issues.**
+**Figure 5H. Development progress and issue status..**
 
-<!-- INSERT IB8 -->
+<img width="1193" height="476" alt="IB10-Shiv-Closed-Open" src="https://github.com/user-attachments/assets/7c93dab5-9b08-4914-8cc1-8f607af93964" />
+
 
 ### 3.5.5 Remaining Team Issues
 
 **Figure 5I. Remaining open GitHub issues at the time of final documentation.**
 
-<!-- INSERT IB9 -->
+<img width="1604" height="806" alt="IB7-Remaining-Team-Open-Issues" src="https://github.com/user-attachments/assets/0eff7f3a-e552-4dde-ac8a-b34b89fd43cc" />
+
+
 
 These screenshots document individual development progress and the overall project status.
 
@@ -362,8 +368,6 @@ through commits, pull requests, automated testing, integration activities, and t
 Additional production evidence is documented on the Demonstration of Application Working, Google Database, and Google Cloud Logging Wiki pages.
 
 ## 4. Major Application Code Files
-
-
 
 
 

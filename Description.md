@@ -595,7 +595,36 @@ These findings were documented in the relevant GitHub backend issues.
 
 Although all automated tests passed, complete live meal analysis, external-user Google Photos access, Firestore persistence through the live application, companion recommendation behavior, and final production deployment remain pending end-to-end verification.
 
-## 6. Remaining Documentation
+## 6. Additional Database/Google Cloud Run Documentation
+
+**Figure M-1: Google Cloud Run Deployment.** PlatePal's frontend, Express backend, and Python ADK agent are deployed as three separate Cloud Run services in the us-west1 region. The ADK service requires authentication, while the frontend and backend are publicly accessible, with user-specific backend operations protected by Firebase Authentication.
+
+<img width="1916" height="929" alt="image" src="https://github.com/user-attachments/assets/12201b5b-c4f9-47e6-80e9-a6f0196f7a4b" />
+
+**Figure M-2: Firestore User Profile and Database Structure.** The Cloud Firestore database stores authenticated user profiles in the `users` collection. Each user document contains account preferences and has separate subcollections for saved meals and fitness goals.
+
+<img width="1833" height="925" alt="Screenshot 2026-11-30 150539" src="https://github.com/user-attachments/assets/5ab81cc5-6950-45c7-867d-fc0350797614" />
+
+**Figure M-3: Firestore Fitness Goals Storage.** PlatePal stores daily nutritional targets, fitness goals, and AI-generated weekly recommendations under each user's `goals/current` document, allowing this information to persist across sessions.
+
+<img width="1555" height="662" alt="Screenshot 2026-11-30 150555" src="https://github.com/user-attachments/assets/e821b508-f0b8-435a-aab5-40ccc0e4cd27" />
+
+**Figure M-4: Firestore Meal History and Corrections.** Saved meal records are stored in a user-specific `meals` subcollection. The example demonstrates persisted meal analysis information, including user-reviewed corrections to food quantities.
+
+<img width="1536" height="653" alt="Screenshot 2026-11-30 150604" src="https://github.com/user-attachments/assets/f0cde24e-b2a8-499d-8dfe-ea8e14e9845a" />
+
+**Figure M-5: Google Cloud Service Account Configuration.** PlatePal uses separate service accounts for its frontend, Express backend, and Python ADK service. All three accounts are enabled and have no user-managed service account keys, supporting secure cloud deployment through managed service identities.
+
+<img width="1898" height="790" alt="Screenshot 2026-11-30 152202" src="https://github.com/user-attachments/assets/0b5c0c31-f867-4e1a-8af1-e1f324ab85ca" />
+
+**Figure M-6: Private ADK Service Security Configuration.** The PlatePal Python ADK service requires IAM authentication and runs under a dedicated Google Cloud service account. This configuration restricts unauthorized access to the AI service and supports secure communication between the Express backend and the ADK agent.
+
+<img width="1905" height="864" alt="Screenshot 2026-11-30 152441" src="https://github.com/user-attachments/assets/af82a5cb-fa70-48de-bd20-9af1b7dd0763" />
+
+**Figure M-7: Backend-to-ADK IAM Permissions.** The PlatePal Express backend service account has the Cloud Run Invoker role on the private Python ADK service. This configuration allows the backend to make authenticated service-to-service requests while preventing unauthenticated access to the AI agent.
+
+<img width="1892" height="437" alt="Screenshot 2026-11-30 152639" src="https://github.com/user-attachments/assets/805d3028-3bb5-4e90-bbe2-ca1289577d00" />
+
 
 ## 6. Remaining Integration and Final Documentation
 

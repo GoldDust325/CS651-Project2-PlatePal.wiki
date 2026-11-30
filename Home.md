@@ -48,7 +48,8 @@ Project 2 extends the original React application into an Express, React, and Nod
 | Photo Integration | Google Photos Picker API |
 | Artificial Intelligence | Google Gemini, Google ADK, Python |
 | Cloud Hosting | Google Cloud Run |
-| Analytics and Monitoring | Google Analytics, Google Cloud Logging |
+| Analytics | Google Analytics (verification pending) |
+| Monitoring | Google Cloud Logging |
 | Version Control | GitHub |
 
 ---

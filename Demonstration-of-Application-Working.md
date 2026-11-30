@@ -308,8 +308,6 @@ and D-20.
 
 #### Matthew Chou — Cloud and Database Integration
 
-**Matthew Chou — Cloud and Database Integration**
-
 - **Cloud Deployment:** Containerized and deployed the PlatePal frontend, Express backend, and Python ADK service using Docker and Google Cloud Run.
 - **Firestore Database:** Configured Cloud Firestore with user profiles, meal history, companion preferences, and user-specific data collections.
 - **Database Operations:** Implemented Firestore services to save, retrieve, update, and delete meal records, ensuring that saved results persist across sessions.

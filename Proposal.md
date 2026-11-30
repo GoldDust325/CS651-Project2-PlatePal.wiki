@@ -1,10 +1,10 @@
-[text](url)# PlatePal: CS 651 Project 2 Proposal
+# PlatePal: CS 651 Project 2 Proposal
 
 **Project:** PlatePal, an AI-Powered Food Analysis Web Application
 
 **Course:** CS 651 Web Systems
 
-**Status:** Proposal completed, pending submission
+**Status:** Submitted and approved — October 21, 2026 (20/20).
 
 ## Project Overview
 

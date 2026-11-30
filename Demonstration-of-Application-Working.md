@@ -308,7 +308,16 @@ and D-20.
 
 #### Matthew Chou — Cloud and Database Integration
 
-<!-- INSERT MATTHEW'S DEMONSTRATION SCREENSHOTS -->
+**Matthew Chou — Cloud and Database Integration**
+
+- **Cloud Deployment:** Containerized and deployed the PlatePal frontend, Express backend, and Python ADK service using Docker and Google Cloud Run.
+- **Firestore Database:** Configured Cloud Firestore with user profiles, meal history, companion preferences, and user-specific data collections.
+- **Database Operations:** Implemented Firestore services to save, retrieve, update, and delete meal records, ensuring that saved results persist across sessions.
+- **Database Security:** Implemented user-scoped database access using verified Firebase Authentication user IDs. Tested that users cannot access or modify another user's saved meals.
+- **Backend and ADK Integration (BE-07):** Implemented the Express-to-ADK service client, allowing the backend to communicate with the Python AI agent using authenticated requests, timeout handling, and error handling.
+- **Cloud Security:** Configured Google Cloud IAM permissions, service accounts, Secret Manager, and secure communication between the backend and private ADK service.
+- **Application Integration Testing:** Verified the deployed application, including Google Photos selection, meal analysis, audio input, saved meal history, and database persistence using multiple accounts.
+- **Project Integration:** Connected the original Project 1 website to the deployed PlatePal Project 2 application and verified that the navigation works.
 
 #### Shiv Shankar Yadav — ADK Agent Development
 

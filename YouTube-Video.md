@@ -2,7 +2,7 @@
 
 ## 1. Project Demonstration Video
 
-[text](https://www.youtube.com/watch?v=SIYcwtqUC5w)
+[https://www.youtube.com/watch?v=SIYcwtqUC5w](https://www.youtube.com/watch?v=SIYcwtqUC5w)
 
 ## 2. Required Video Content
 

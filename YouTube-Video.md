@@ -58,6 +58,6 @@ The final project demonstration will follow the presentation sequence specified 
 
 ## 3. Video Submission Status
 
-Final recording, YouTube upload, and video accessibility verification remain pending.
+Final recording, YouTube upload, has been uploaded.
 
 The final video will follow the required presentation order and use the instructor-provided PowerPoint to introduce each section.

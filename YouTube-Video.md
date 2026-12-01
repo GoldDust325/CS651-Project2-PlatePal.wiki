@@ -2,7 +2,7 @@
 
 ## 1. Project Demonstration Video
 
-**YouTube Video URL:** Pending final recording and upload.
+[text](https://www.youtube.com/watch?v=SIYcwtqUC5w)
 
 ## 2. Required Video Content
 

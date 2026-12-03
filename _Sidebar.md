@@ -7,6 +7,7 @@
 - [Demonstration of Application Working](Demonstration-of-Application-Working)
 - [Google Database](Google-Database)
 - [Code](Code)
+  - [Code Styling and Comments](Code-Styling-and-Comments)
 - [Analytics](Analytics)
 - [Google Cloud Logging](Google-Cloud-Logging)
 - [YouTube Video](YouTube-Video)

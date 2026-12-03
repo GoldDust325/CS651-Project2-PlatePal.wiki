@@ -38,6 +38,7 @@ and supporting project files, including:
 
 ## Additional Repository Resources
 
+- [Code Styling and Comments](Code-Styling-and-Comments)
 - [GitHub Commit History](https://github.com/GoldDust325/CS651-Project2-PlatePal/commits/main/)
 - [GitHub Issues Board](https://github.com/GoldDust325/CS651-Project2-PlatePal/issues)
 - [GitHub Pull Requests](https://github.com/GoldDust325/CS651-Project2-PlatePal/pulls)

@@ -4,7 +4,7 @@ We use lower camel case for JavaScript functions and variables. For example, `cr
 
 ## Comments
 
-We use comments throughout the project to explain decisions that a reader might otherwise have to infer. In the Google Photos code, a comment explains why the access token stays in memory. In the Express client, another explains why the backend waits slightly longer than the agent service before timing out. These notes give teammates context when they change how the services communicate. [Google Photos code](https://github.com/GoldDust325/CS651-Project2-PlatePal/blob/main/frontend/react/lib/googlePhotos.js) · [Express agent client](https://github.com/GoldDust325/CS651-Project2-PlatePal/blob/main/server/services/adkClient.js)
+Comments are in every function and throughout the code to explain important details and identifiers.
 
 ## Project structure
 

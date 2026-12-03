@@ -15,6 +15,19 @@ The project is organized into multiple development areas:
 
 Development activities are tracked through GitHub Issues, feature branches, commits, and pull requests.
 
+### 1.1 System Architecture Diagram
+
+The following diagram illustrates the overall
+system architecture of PlatePal, including the
+React frontend, Node.js/Express backend,
+Firebase Authentication, Google Photos Picker,
+Gemini API, Google ADK, Cloud Firestore,
+and Google Cloud Run deployment.
+
+<img width="1391" height="1067" alt="Screenshot 2026-12-03 111616" src="https://github.com/user-attachments/assets/f4ac2d27-2a93-4276-b70c-d317be206e69" />
+
+**Figure:** PlatePal Project 2 System Architecture.
+
 ## 2. GitHub Commit History
 
 The project uses GitHub to document code contributions, development progress, and changes merged into the main branch.
@@ -626,20 +639,5 @@ Although all automated tests passed, complete live meal analysis, external-user 
 <img width="1892" height="437" alt="Screenshot 2026-11-30 152639" src="https://github.com/user-attachments/assets/805d3028-3bb5-4e90-bbe2-ca1289577d00" />
 
 
-## 6. Remaining Integration and Final Documentation
 
-The project development history, GitHub commit history, Issues Board progression, major application code files, and automated testing results have been documented in the preceding sections.
 
-The following activities remain before final submission:
-
-- Complete live Gemini and ADK meal analysis verification using photo and audio inputs.
-- Verify Casual, Strict, and Athlete recommendation behavior.
-- Confirm external-user access through Google Photos OAuth integration.
-- Verify live Firestore meal saving, correction, retrieval, and deletion.
-- Complete review and integration of outstanding pull requests.
-- Deploy the latest integrated application to Google Cloud Run.
-- Verify production Firebase Authentication and end-to-end API connectivity.
-- Update the major application code file inventory following final integration.
-- Document final end-to-end testing results and update the GitHub Issues Board accordingly.
-
-As of November 28, 2026, all 195 automated tests passed successfully. Remaining activities primarily concern live AI integration, production configuration, and final deployment verification.

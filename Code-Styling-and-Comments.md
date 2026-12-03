@@ -1,6 +1,7 @@
 ## Naming Conventions
 
 We use lower camel case for JavaScript functions and variables. For example, `createMealFormData` builds the meal upload, and `companionStyle` holds the user's selected coaching style. React components use PascalCase, as in `MealPicker` and `MealPreview`.
+
 <img width="278" height="479" alt="ReactNaming" src="https://github.com/user-attachments/assets/c35b8710-3c8e-4e8e-80eb-e83d81ac972d" />
 <img width="266" height="380" alt="jsNaming" src="https://github.com/user-attachments/assets/f9d6209b-4187-4387-a85c-d7d3edb937d4" />
 

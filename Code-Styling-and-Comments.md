@@ -1,6 +1,6 @@
 ## Naming conventions
 
-We use lower camel case for JavaScript functions and variables. For example, `createMealFormData` builds the meal upload, and `companionStyle` holds the user's selected coaching style. React components use PascalCase, as in `MealPicker` and `MealPreview`. In the Python agent service, functions follow Python's snake_case convention, as in `get_recent_meals`. [Meal upload code](https://github.com/GoldDust325/CS651-Project2-PlatePal/blob/main/frontend/react/lib/mealAnalysisContract.js) · [Agent history code](https://github.com/GoldDust325/CS651-Project2-PlatePal/blob/main/adk_service/history.py)
+We use lower camel case for JavaScript functions and variables. For example, `createMealFormData` builds the meal upload, and `companionStyle` holds the user's selected coaching style. React components use PascalCase, as in `MealPicker` and `MealPreview`.
 
 ## Comments
 
